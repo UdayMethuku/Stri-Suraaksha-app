@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+<TextView
+    android:id="@+id/user"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/hello_world"/>
+
+
+    <EditText
+        android:id="@+id/driverName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:hint="Driver Name" />
+
+    <EditText
+            android:id="@+id/driverPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/driverName"
+            android:layout_alignParentEnd="true"
+
+            android:hint="Driver Phone Number" />
+
+        <EditText
+            android:id="@+id/driverAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:hint="Driver Address" />
+
+        <EditText
+            android:id="@+id/driverNumberPlate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:hint="Number Plate" />
+
+    <Button
+        android:id="@+id/scanQRCodeButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="Scan QR Code" />
+
+    <Button
+            android:id="@+id/selectContactsButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:text="Select Contacts" />
+
+        <Button
+            android:id="@+id/sendButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+
+            android:text="Send Details" />
+
+
+
+
+    <Button
+        android:id="@+id/logout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/logout" />
+
+
+</LinearLayout>
